@@ -1,7 +1,7 @@
 # Swoleaf 🍃
 https://swoleaf01.netlify.app/
 
-A personal strength app for tracking those sweet gains 💪
+A personal strength-training web app for structured workout tracking and progression (Vue)
 
 ### Lifts
 - Squat
